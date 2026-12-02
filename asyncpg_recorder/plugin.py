@@ -34,7 +34,7 @@ def pytest_runtestloop(session):
     global POSTGRES_STARTED
 
     if not POSTGRES_STARTED and POSTGRES_NEEDED:
-        POSTGRES = PostgresContainer("postgres").start()  # type: ignore
+        POSTGRES = PostgresContainer("postgres").start()
         dsn = "postgres://{user}:{password}@127.0.0.1:{port}/{database}".format(
             user=POSTGRES.username,
             password=POSTGRES.password,

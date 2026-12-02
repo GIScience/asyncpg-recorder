@@ -10,7 +10,9 @@ from pathlib import Path
 from typing import Callable
 
 import asyncpg
-from asyncpg.protocol.protocol import _create_record as Record  # noqa: N812
+from asyncpg.protocol.protocol import (
+    _create_record as Record,  # noqa: N812  # ty: ignore[missing-module-member]
+)
 from pytest_nodeid_to_filepath import get_filepath
 
 logger = logging.getLogger(__name__)
@@ -36,7 +38,7 @@ class HashError(KeyError):
 # TODO: Fix C901
 def use_cassette(func: Callable):  # noqa: C901
     """Replay or record database response."""
-    func.asyncpg_recorder: bool = True
+    func.asyncpg_recorder = True  # ty: ignore[missing-attribute]
 
     # TODO: Fix C901
     @wraps(func)
