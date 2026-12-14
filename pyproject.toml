@@ -20,9 +20,9 @@ license = "LGPL-3.0-only"
 license-files = ["COPYING*"]
 dependencies = [
     "asyncpg>=0.31.0",
-    "pytest>=9.0.2",
+    "pytest>=9.0.2,<10.0.0",
     "pytest-nodeid-to-filepath>=0.1.0",
-    "testcontainers[postgres]>=4.9.1",
+    "testcontainers[postgres]>=4.9.1,<5.0.0",
 ]
 
 [project.urls]
@@ -49,7 +49,6 @@ dev = [
     "pytest-cov>=7.0.0",
     "pytest-randomly>=4.0.1",
     "ruff==0.14.14",
-    "testcontainers[postgres]>=4.9.1",
     "ty>=1.0.0",
     "vcrpy>=7.0.0",
 ]
