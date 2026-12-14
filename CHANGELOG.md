@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Release 0.12.0
+
+* build: upgrade dependencies
+
 ## Release 0.11.0
 
 * build: change source of `pytest-nodeid-to-filepath` to pypi (1070619)
